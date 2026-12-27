@@ -1,5 +1,5 @@
 {
-  "name": "skycloud-corporate-website",
+  "name": "orqevia-corporate-website",
   "version": "1.0.0",
   "private": true,
   "scripts": {"dev": "next dev", "build": "next build", "start": "next start", "lint": "next lint"},
