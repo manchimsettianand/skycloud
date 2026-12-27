@@ -59,12 +59,12 @@ export default function SiteHeader() {
         <a
           href="#home"
           className="brand"
-          aria-label="SkyCloud home"
+          aria-label="ORQEVIA home"
           onClick={navigate}
         >
           <Image
-            src="/images/skycloud-logo-horizontal.webp"
-            alt="SkyCloud"
+            src="/images/orqevia-logo-horizontal.svg"
+            alt="ORQEVIA"
             width={210}
             height={60}
             priority

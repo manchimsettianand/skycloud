@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="84" viewBox="0 0 460 84" fill="none">
+  <g transform="translate(8 7)" stroke="#A995FF" stroke-width="2.4">
+    <circle cx="34" cy="34" r="22" opacity=".95"/>
+    <ellipse cx="34" cy="34" rx="31" ry="11" transform="rotate(-34 34 34)" opacity=".8"/>
+    <ellipse cx="34" cy="34" rx="31" ry="11" transform="rotate(58 34 34)" opacity=".5"/>
+    <circle cx="34" cy="34" r="5.5" fill="#A995FF" stroke="none"/>
+    <circle cx="61" cy="18" r="3.5" fill="#F1F1F7" stroke="none"/>
+  </g>
+  <text x="91" y="47" fill="#F1F1F7" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600" letter-spacing="5">ORQEVIA</text>
+  <text x="94" y="67" fill="#A995FF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="4.2">ORBITAL COMPUTING</text>
+</svg>

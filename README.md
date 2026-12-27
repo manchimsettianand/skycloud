@@ -1,6 +1,6 @@
-# SkyCloud corporate website
+# ORQEVIA corporate website
 
-A Next.js App Router website for SkyCloud, using the supplied brand logo, founder portraits, reference layout and ODC-1 concept visual. The visual language follows the requested black / deep-navy / silver / violet palette.
+A Next.js App Router website for ORQEVIA, using the ORQEVIA vector wordmark, founder portraits, reference layout and ODC-1 concept visual. The visual language follows the requested black / deep-navy / silver / violet palette.
 
 ## Stack
 
@@ -33,11 +33,11 @@ The API validates fields server-side and includes a honeypot field. For producti
 
 ## ODC-1 Blender model
 
-The supplied source file is preserved at `source-model/SkyCloud_ODC1.blend`. Browsers cannot render `.blend` files directly. Export a web-ready GLB from Blender and place it at `public/models/odc1.glb`.
+The supplied source file is preserved at `source-model/ORQEVIA_ODC1.blend`. Browsers cannot render `.blend` files directly. Export a web-ready GLB from Blender and place it at `public/models/odc1.glb`.
 
 Suggested export workflow:
 
-1. Open `source-model/SkyCloud_ODC1.blend` in Blender.
+1. Open `source-model/ORQEVIA_ODC1.blend` in Blender.
 2. Inspect the scene, camera, materials, and linked assets. If the original `.blend` references external textures or scripts, relink those assets first.
 3. Select the ODC-1 model objects (exclude camera, world and any Earth/background environment if those should remain website layers).
 4. Use **File → Export → glTF 2.0**.
@@ -49,7 +49,7 @@ The current website uses the generated cinematic ODC-1 concept image as a visual
 
 ## Content accuracy
 
-The prototype figures shown on the site are explicitly marked as preliminary planning estimates from the SkyCloud 1 kW Prototype Base Paper dated 21 October 2026. They are not verified flight specifications or proof of deployed capability. The website distinguishes current R&D from planned future stages.
+The prototype figures shown on the site are explicitly marked as preliminary planning estimates from the ORQEVIA 1 kW Prototype Base Paper dated 21 October 2026. They are not verified flight specifications or proof of deployed capability. The website distinguishes current R&D from planned future stages.
 
 ## Deployment
 
@@ -60,7 +60,7 @@ The prototype figures shown on the site are explicitly marked as preliminary pla
 
 ## Important pre-launch checks
 
-- Replace the sender email with a verified SkyCloud-owned domain.
+- Replace the sender email with a verified ORQEVIA-owned domain.
 - Add a privacy policy and any applicable consent language before collecting visitor data.
 - Add persistent rate limiting / CAPTCHA to the contact endpoint.
 - Export and integrate the GLB model.
