@@ -65,8 +65,8 @@ export default function SiteHeader() {
           <Image
             src="/images/orqevia-logo-horizontal.svg"
             alt="ORQEVIA"
-            width={210}
-            height={60}
+            width={380}
+            height={72}
             priority
           />
         </a>
