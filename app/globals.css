@@ -44,3 +44,8 @@ section[id] {
 .mobile-nav a.active {
   color: #a995ff;
 }
+
+/* ORQEVIA text wordmark, used in place of the retired SkyCloud logo artwork. */
+.brand-wordmark,.footer-wordmark{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:.16em;color:#f4f5fa;white-space:nowrap;text-shadow:0 0 22px rgba(169,149,255,.22)}
+.brand-wordmark{font-size:22px}
+.footer-wordmark{font-size:19px;margin:0 0 15px}
