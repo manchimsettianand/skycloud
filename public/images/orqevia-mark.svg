@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
-  <g transform="translate(8 8)" stroke="#A995FF" stroke-width="2.2">
-    <circle cx="24" cy="24" r="16" opacity=".95"/>
-    <ellipse cx="24" cy="24" rx="23" ry="8.5" transform="rotate(-34 24 24)" opacity=".8"/>
-    <ellipse cx="24" cy="24" rx="23" ry="8.5" transform="rotate(58 24 24)" opacity=".5"/>
-    <circle cx="24" cy="24" r="4.5" fill="#A995FF" stroke="none"/>
-    <circle cx="44" cy="12" r="3" fill="#F1F1F7" stroke="none"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+<defs><linearGradient id="orbit" x1="7" y1="55" x2="59" y2="9"><stop stop-color="#762CFF"/><stop offset=".55" stop-color="#B94BFF"/><stop offset="1" stop-color="#7D32FF"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g stroke="#F7F7FF" stroke-width="1.8" opacity=".98">
+<circle cx="31" cy="31" r="20"/>
+<path d="M31 11C21 20 21 42 31 51M31 11C41 20 41 42 31 51M12 25H50M12 37H50"/>
+</g>
+<g fill="#F7F7FF"><rect x="28.5" y="18.5" width="5" height="5"/><rect x="20" y="29" width="4.5" height="4.5"/><rect x="37.5" y="34" width="5" height="5"/><circle cx="8.5" cy="43" r="2.5"/><circle cx="56" cy="17" r="2.5"/></g>
+<path d="M6.5 43.5C20 57 44 51 56 17.5C48 5 20 8 8 31.5" stroke="url(#orbit)" stroke-width="3.1" stroke-linecap="round" filter="url(#glow)"/>
 </svg>

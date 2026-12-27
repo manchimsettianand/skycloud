@@ -34,8 +34,8 @@ export async function POST(request: Request) {
       from,
       to: [to],
       reply_to: email,
-      subject: `[SkyCloud website] ${topic} — ${safe(name)}`,
-      text: `New enquiry from the SkyCloud website\n\nName: ${safe(name)}\nEmail: ${safe(email)}\nOrganization: ${safe(organization || 'Not provided')}\nEnquiry type: ${topic}\n\nMessage:\n${safe(message)}\n`,
+      subject: `[ORQEVIA website] ${topic} — ${safe(name)}`,
+      text: `New enquiry from the ORQEVIA website\n\nName: ${safe(name)}\nEmail: ${safe(email)}\nOrganization: ${safe(organization || 'Not provided')}\nEnquiry type: ${topic}\n\nMessage:\n${safe(message)}\n`,
     }),
   });
   if (!emailResponse.ok) {
